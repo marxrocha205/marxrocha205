@@ -42,7 +42,7 @@ Ao longo da minha jornada, atuei diretamente em desafios complexos como Tech Lea
 Sinta-se à vontade para entrar em contato para discutir sobre arquitetura de software, ecossistemas de IA, desenvolvimento backend ou game dev.
 
 *   **Email:** [marxrocha.s@gmail.com](mailto:marxrocha.s@gmail.com)
-*   **LinkedIn:** [linkedin.com/in/seu-perfil](https://linkedin.com/in/seu-perfil)
+*   **LinkedIn:** [https://www.linkedin.com/in/marx-rocha/](https://www.linkedin.com/in/marx-rocha/)
 
 ---
 *Focado em transformar problemas complexos em soluções escaláveis.*
