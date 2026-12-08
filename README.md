@@ -4,45 +4,49 @@
 
 # Olá, eu sou Marx Rocha
 
-**Engenheiro de Software Sênior & Tech Lead**
+**Desenvolvedor de Integração Sênior @ Mills · Engenheiro de Software & Tech Lead**
 
-Sou um Engenheiro de Software focado em construir sistemas robustos, escaláveis e de fácil manutenção. Com forte atuação no desenvolvimento de arquiteturas modernas, tenho experiência liderando equipes e projetando soluções de ponta a ponta — desde plataformas SaaS multi-tenant até sistemas multimodais de Inteligência Artificial e integrações complexas.
+Sou Engenheiro de Software com foco em sistemas robustos, escaláveis e fáceis de manter. Hoje atuo como **Desenvolvedor de Integração Sênior na Mills**, conectando sistemas, APIs e fluxos de dados para que diferentes plataformas conversem de forma confiável.
 
-Minha filosofia de trabalho é baseada em rigor técnico: aplico ativamente princípios **SOLID**, **Clean Architecture** e **Clean Code** para garantir que o software não apenas resolva o problema atual, mas evolua de forma previsível e resiliente.
+Antes disso, passei quase quatro anos na **MediaPro Software (Globo)**, e ao longo da carreira liderei equipes e projetei soluções de ponta a ponta — de plataformas SaaS multi-tenant a sistemas multimodais de Inteligência Artificial e integrações complexas.
+
+Minha filosofia de trabalho é baseada em rigor técnico: aplico **SOLID**, **Clean Architecture** e **Clean Code** para que o software não só resolva o problema de hoje, mas evolua de forma previsível e resiliente.
+
+## 💼 Experiência
+
+| Período | Empresa | Função |
+|---|---|---|
+| Atual | **Mills** | Desenvolvedor de Integração Sênior |
+| fev/2023 – nov/2026 | **MediaPro Software (Globo)** | Engenheiro de Software |
 
 ## 🛠 Especialidades e Tecnologias
 
-Meu stack atual reflete a necessidade de construir plataformas performáticas e escaláveis:
-
-<div align="left" style="display: flex; gap: 15px; margin-top: 10px; margin-bottom: 20px;">
-  
-  <img src="https://github.com/user-attachments/assets/f9264c1a-1dbe-4159-a5d8-9db00ed081f2" alt="Python" width="50" />
-  <img src="https://github.com/user-attachments/assets/aca1a174-e7f6-4c97-ad0b-15bf63201e95" alt="VS Code" width="50" />
-  <img src="https://github.com/user-attachments/assets/60bc8c0f-b702-4dba-bc8e-36734782ef4c" alt="Spring" width="50" />
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,java,ts,cs,spring,fastapi,nodejs,nextjs,react,postgres,sqlite,docker,githubactions,unity,vscode" alt="Tecnologias" />
+</p>
 
 *   **Linguagens:** Python, Java, TypeScript, C#
-*   **Backend & APIs:** Spring Boot, FastAPI, Node.js, Arquitetura Multi-tenant
+*   **Integrações & APIs:** REST, Webhooks, integração entre sistemas corporativos, orquestração de fluxos de dados
+*   **Backend:** Spring Boot, FastAPI, Node.js, Arquitetura Multi-tenant
 *   **Frontend:** Next.js, React
 *   **Bancos de Dados:** PostgreSQL, SQLite, SQLAlchemy, Alembic
 *   **Infraestrutura:** Docker, Docker Compose, CI/CD
 *   **Game Development:** Unity, C#, Multiplayer Networking, WebGL
 
-## 💡 Áreas de Atuação e Experiência
+## 💡 Áreas de Atuação
 
-Ao longo da minha jornada, atuei diretamente em desafios complexos como Tech Lead e Engenheiro:
+*   **Integração de Sistemas:** Desenho e desenvolvimento de integrações entre plataformas corporativas, garantindo consistência de dados, rastreabilidade e tolerância a falhas.
+*   **Inteligência Artificial & SaaS:** Plataformas conversacionais multimodais (como ScreenAI) e integração com LLMs para processamento de dados e agentes autônomos.
+*   **Automação & Chatbots:** Arquitetura de ecossistemas para integração com WhatsApp e orquestração de bots (projetos como T3A).
+*   **Sistemas de Dados em Larga Escala:** Motores de web scraping, extração e filtragem de dados complexos (projetos na Straub Consultoria).
+*   **Game Development:** Jogos multiplayer com sincronização de rede, mecânicas 2D e sistemas em Unity.
 
-*   **Inteligência Artificial & SaaS:** Desenvolvimento de plataformas conversacionais multimodais (como ScreenAI) e integração avançada com LLMs para processamento de dados e agentes autônomos.
-*   **Automação & Chatbots:** Arquitetura e desenvolvimento de ecossistemas robustos para integração com WhatsApp e orquestração de bots (projetos como T3A).
-*   **Sistemas de Dados em Larga Escala:** Criação de motores de web scraping, extração e filtragem de dados complexos (projetos na Straub Consultoria).
-*   **Game Development:** Design e arquitetura de jogos multiplayer, envolvendo sincronização de rede, mecânicas 2D e sistemas baseados em Unity.
+## 📫 Contato
 
-## 📫 Contato & Conexão
-
-Sinta-se à vontade para entrar em contato para discutir sobre arquitetura de software, ecossistemas de IA, desenvolvimento backend ou game dev.
+Bora conversar sobre integrações, arquitetura de software, IA, backend ou game dev.
 
 *   **Email:** [marxrocha.s@gmail.com](mailto:marxrocha.s@gmail.com)
-*   **LinkedIn:** [https://www.linkedin.com/in/marx-rocha/](https://www.linkedin.com/in/marx-rocha/)
+*   **LinkedIn:** [linkedin.com/in/marx-rocha](https://www.linkedin.com/in/marx-rocha/)
 
 ---
 *Focado em transformar problemas complexos em soluções escaláveis.*
